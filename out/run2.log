@@ -1,0 +1,16 @@
+raw (420, 64, 52) classes=['bend', 'fall', 'lie down', 'run', 'sitdown', 'standup', 'walk'] min=-4570.40 max=1556.90
+diagnostic {'userID_from_static_response': 40.2, 'userID_from_dynamics': 48.8, 'activity_from_static_response': 86.4, 'activity_from_dynamics': 86.0, 'chance_user': 33.3, 'chance_activity': 14.3}
+user 1 seed 0 done
+user 1 seed 1 done
+user 1 seed 2 done
+user 2 seed 0 done
+user 2 seed 1 done
+user 2 seed 2 done
+user 3 seed 0 done
+user 3 seed 1 done
+user 3 seed 2 done
+tempo ratios [0.976, 0.955, 1.025, 0.979, 1.047, 1.022]
+rand_warp  cnn  61.9±4.7  rf  58.7±6.5
+tempo_5    cnn  61.6±4.0  rf  57.2±4.7
+tempo_10   cnn  62.0±5.3  rf  56.3±4.2
+tempo_40   cnn  61.6±5.1  rf  58.4±6.0

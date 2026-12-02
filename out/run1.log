@@ -1,0 +1,23 @@
+raw (420, 64, 52) classes=['bend', 'fall', 'lie down', 'run', 'sitdown', 'standup', 'walk'] min=-4570.40 max=1556.90
+user 1 seed 0 done (49s)
+user 1 seed 1 done (85s)
+user 1 seed 2 done (127s)
+user 2 seed 0 done (164s)
+user 2 seed 1 done (199s)
+user 2 seed 2 done (233s)
+user 3 seed 0 done (279s)
+user 3 seed 1 done (323s)
+user 3 seed 2 done (363s)
+
+method          TinyCNN %         RF %
+base           60.3±5.3    58.6±6.1 
+rand_aug       62.6±3.4    56.7±7.3 
+phyaug_5       61.8±6.2    59.4±4.1 
+align_5        55.6±8.1    46.1±5.9 
+label_5        62.6±5.4    60.4±7.5 
+phyaug_10      62.8±3.8    57.4±3.9 
+align_10       56.1±5.7    46.1±5.1 
+label_10       65.7±5.6    64.3±9.0 
+phyaug_40      63.1±4.5    58.6±4.7 
+align_40       60.2±4.4    48.0±4.1 
+label_40       82.2±7.2    74.7±9.4 
